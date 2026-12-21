@@ -1,7 +1,49 @@
-Project Name
+Customer Satisfaction Radar
 ==============================
 
-This project is a starting Pack for MLOps projects based on the subject "movie_recommandation". It's not perfect so feel free to make some modifications on it.
+A machine learning service that identifies dissatisfied customers from the text of their reviews, so that critical cases can be handled first.
+
+Customer feedback is a key signal of supply chain quality: it reveals product defects, delivery delays, damage, and mismatches between the product and its description. Reading every review manually does not scale, so this project automates the first step: flagging dissatisfied customers.
+
+The project uses [Amazon Reviews 2023](https://amazon-reviews-2023.github.io/) dataset and focuses on building a complete, reproducible MLOps pipeline: data ingestion, model training, experiment tracking, deployment, and monitoring.
+
+Environment Setup
+------------
+
+This project uses [uv](https://docs.astral.sh/uv/) to manage Python and its dependencies.
+
+### 1. Install uv
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+See the [uv installation guide](https://docs.astral.sh/uv/getting-started/installation/) for other options.
+
+### 2. Create the virtual environment and install dependencies
+
+From the project root, run:
+
+```bash
+uv sync
+```
+
+This creates the `.venv` folder and installs all dependencies from `uv.lock`, including development dependencies such as `ipykernel`.
+
+### 3. Activate the virtual environment
+
+```bash
+# macOS / Linux
+source .venv/bin/activate
+
+# Windows (PowerShell)
+.venv\Scripts\activate
+```
+
+To deactivate it, run `deactivate`.
+
+You can also run commands without activating the environment by using `uv run`, for example `uv run python src/models/train_model.py`.
+
 
 Project Organization
 ------------

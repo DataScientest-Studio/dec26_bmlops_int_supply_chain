@@ -2,9 +2,21 @@
 name = "dec26-bmlops-int-supply-chain"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "fastapi>=0.168.3",
+    "mlflow>=1.27.0",
+    "pandas>=3.1.2",
+    "pyarrow>=27.0.0",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.10.0",
+    "sqlalchemy>=2.1.10",
+    "uvicorn>=0.58.0",
+]
 
 [dependency-groups]
 dev = [
+    "httpx>=0.29.0",
     "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "pytest>=9.2.0",
 ]
